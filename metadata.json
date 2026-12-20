@@ -1,0 +1,6 @@
+{
+  "name": "صائم الذكي - منبه ومساعد الصيام الإسلامي",
+  "description": "تطبيق صوم ذكي يذكر بمواعيد الصيام المستحب والواجب مع منبهات السحور والإفطار ومساعد الذكاء الاصطناعي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
